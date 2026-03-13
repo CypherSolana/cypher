@@ -1,0 +1,23 @@
+{
+  "name": "tokenized-agents-buyback",
+  "version": "1.0.0",
+  "description": "Pump tokenized agent with 100% buyback strategy — all revenue buys back the agent token.",
+  "main": "src/server/invoice.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/server/invoice.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pump-fun/agent-payments-sdk": "3.0.0",
+    "@solana/spl-token": "^0.3.11",
+    "@solana/web3.js": "^1.98.0",
+    "bs58": "^5.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
